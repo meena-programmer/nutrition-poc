@@ -1,0 +1,183 @@
+.dressing-room {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    color: #333;
+    background: linear-gradient(to bottom, #f5e6d3 0%, #e8d2b8 70%, #d9b88f 100%);
+    position: relative;
+    overflow: hidden;
+
+    // subtle floor shadow
+    &::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 120px;
+        background: radial-gradient(circle at center, #caa97b 0%, #b88a5a 80%);
+        z-index: 0;
+    }
+
+    h2 {
+        margin-top: 20px;
+        font-size: 28px;
+        font-weight: 600;
+    }
+
+    p {
+        margin-bottom: 20px;
+        font-size: 16px;
+    }
+}
+
+.game-area {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    z-index: 1;
+}
+
+.character-stage {
+    // background: #fdfdfd;
+    border: 4px solid #c9b48a;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+}
+
+.cupboard {
+    position: relative;
+    width: 220px;
+    height: 400px;
+    background: linear-gradient(to bottom, #d2b48c, #b38b5d);
+    border: 5px solid #8b6f47;
+    border-radius: 12px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+
+    h3 {
+        margin: 10px 0;
+        font-weight: bold;
+        color: #4a3b2a;
+    }
+
+    .rack {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding-top: 20px;
+    }
+
+}
+
+.draggable-item {
+    width: 90%;
+    border: none;
+    border-bottom: 5px solid #8b6f47;
+    border-radius: 8px;
+    padding: 8px;
+    cursor: grab;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    img {
+        width: 100px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    p {
+        margin: 5px 0 0;
+        font-size: 14px;
+    }
+
+    &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+    }
+
+    &.dragging {
+        opacity: 0.5;
+        transform: scale(1.1);
+    }
+}
+
+.completion-message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: green;
+    z-index: 1;
+
+    button {
+        margin-top: 10px;
+        padding: 8px 16px;
+        background: #4caf50;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.2s ease;
+
+        &:hover {
+            background: #45a049;
+        }
+    }
+}
+
+.bubble-text {
+    display: inline-block;
+    //   background: linear-gradient(135deg, #fff 0%, #f9f9f9 100%);
+    padding: 14px 24px;
+    font-family: 'Press Start 2P', cursive; // gaming font
+    font-size: 14px; // pixel fonts look better smaller
+    color: #2a1f0f;
+    text-shadow: 2px 2px #ffd700; // retro glow
+    margin: 15px auto;
+    max-width: 80%;
+    text-align: center;
+    position: relative;
+
+    &.anim {
+        border: 3px solid #c9b48a;
+        border-radius: 25px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+        animation: bubblePop 0.6s ease forwards, bubblePulse 3s infinite ease-in-out;
+    }
+}
+
+
+
+// Pop‑in effect when bubble appears
+@keyframes bubblePop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+// Gentle pulsing glow
+@keyframes bubblePulse {
+    0% {
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 25px rgba(255, 215, 0, 0.7);
+    }
+
+    100% {
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+}

@@ -1,0 +1,202 @@
+{
+  "12-17": {
+    "age_group": 1,
+    "questions": {
+      "focus": [
+        "Si Kecil mencari mainan yang sedang Mom sembunyikan",
+        "Si Kecil berhasil menumpuk dua benda keatas",
+        "Si Kecil melihat objek yang familiar saat Mom sebutkan namanya"
+      ],
+      "thinking": [
+        "Si Kecil menunjuk benda yang Ia inginkan",
+        "Si Kecil berhasil memasukkan lalu mengeluarkan benda-benda kecil dari botol minum",
+        "SI Kecil berhasil mencocokkan benda sesuai bentuknya"
+      ],
+      "learning": [
+        "Si Kecil mencoba menggunakan gelas dan sendok sesuai fungsinya",
+        "Si Kecil mencoba menirukan kata-kata yang Mom ucapkan",
+        "Si Kecil menirukan cara Mom menggerakan suatu benda"
+      ]
+    }
+  },
+  "18-23": {
+    "age_group": "1,5",
+    "questions": {
+      "focus": [
+        "Si Kecil melihat dengan seksama buku yang sedang Mom bacakan",
+        "Si Kecil berhasil melakukan satu perintah yang Mom minta",
+        "Si Kecil memindahkan kacang dari satu wadah ke wadah lain menggunakan ibu jari dan telunjuknya"
+      ],
+      "thinking": [
+        "Si Kecil memainkan mainan dengan menggerakkannya",
+        "Si Kecil mengenali sepuluh benda yang sering Ia lihat",
+        "Si Kecil bisa membedakan anak laki-laki dan anak perempuan"
+      ],
+      "learning": [
+        "Si Kecil memegang sendok lalu mengarahkannya ke mulut saat makan",
+        "Si Kecil memegang gelas dan minum sendiri tanpa banyak tumpah",
+        "Si Kecil menirukan cara Mom menggunakan sapu atau lap"
+      ]
+    }
+  },
+  "24-29": {
+    "age_group": 2,
+    "questions": {
+      "focus": [
+        "Si Kecil menunjuk bagian tubuh yang benar saat Mom sebutkan namanya",
+        "Si Kecil menyuap nasi sendiri ke mulutnya tanpa banyak tumpah",
+        "Si Kecil mencoba melipat kertas menjadi dua bagian setelah Mom contohkan"
+      ],
+      "thinking": [
+        "Si Kecil memahami konsep di atas, di bawah, di depan dan di belakang",
+        "Si Kecil mampu mengelompokkan benda sesuai dengan warnanya",
+        "Si Kecil mampu memegang benda dengan satu tangan sambil menggunakan tangan lainnya"
+      ],
+      "learning": [
+        "Si Kecil menekan tombol untuk menyalakan mainan",
+        "Si Kecil mampu menyampaikan keinginannya dengan dua kata seperti, \"Susu lagi\"",
+        "Si Kecil mengulang-ulang pertanyaan, misalnya \"Itu apa?\""
+      ]
+    }
+  },
+  "30-35": {
+    "age_group": "2,5",
+    "questions": {
+      "focus": [
+        "Si Kecil menunjuk satu warna dengan benar saat Mom bertanya",
+        "Si Kecil menunjuk sebuah bagian dari benda dengan benar saat Mom bertanya",
+        "Si Kecil menunjuk dan menyebutkan dua nama hewan dari gambar sekelompok hewan"
+      ],
+      "thinking": [
+        "Si Kecil bermain pura-pura seperti menyuapi boneka hewan dengan balok",
+        "Si Kecil membawakan benda sebanyak dua buah sesuai yang Mom minta",
+        "Si Kecil mampu mengelompokkan mainan sesuai dengan jenisnya"
+      ],
+      "learning": [
+        "Si Kecil mampu membuka kancing atau retsleting besar",
+        "Si Kecil mampu melepas pakaian tanpa dibantu",
+        "Si Kecil sering bertanya menggunakan kata \"Apa?\""
+      ]
+    }
+  },
+  "36-41": {
+    "age_group": 3,
+    "questions": {
+      "focus": [
+        "Si Kecil berhasil memasukkan tali yang tebal ke lubang manik-manik berukuran besar",
+        "Si Kecil mampu menggambar sebuah garis lurus setelah Mom beri contoh",
+        "Si Kecil berhasil menunjuk suatu objek dengan benar di antara banyak objek"
+      ],
+      "thinking": [
+        "Si Kecil menyebutkan nama panggilannya saat ditanya",
+        "Si Kecil mengerti konsep ukuran sederhana seperti mainan yang lebih besar",
+        "Si Kecil dapat menceritakan kegiatan yang terjadi di buku cerita"
+      ],
+      "learning": [
+        "Si Kecil menghindari hal berbahaya setelah diperingatkan oleh Mom",
+        "Si Kecil dapat memakai kaos dan sepatu tanpa tali secara mandiri",
+        "Si Kecil dapat menuang air ke dalam gelas dengan sedikit bantuan dari Mom"
+      ]
+    }
+  },
+  "42-47": {
+    "age_group": "3,5",
+    "questions": {
+      "focus": [
+        "Si Kecil mengingat dan menceritakan kembali video yang baru saja Ia tonton",
+        "Si Kecil mengerti untuk mengantri dan menunggu giliran",
+        "Si Kecil menggambar kembali sebuah lingkaran setelah Mom beri contoh"
+      ],
+      "thinking": [
+        "Si Kecil mampu membedakan 2 objek berdasarkan kombinasi warna dan ukurannya",
+        "Si Kecil suka memodifikasi beberapa objek menjadi suatu kreasi baru",
+        "Si Kecil dapat mengikuti aturan permainan sederhana"
+      ],
+      "learning": [
+        "Si Kecil sering bertanya dengan menggunakan kata \"Siapa?\", \"Apa\", dan \"Di mana?\"",
+        "Si Kecil mampu memakai baju, celana, dan kaos kaki sendiri",
+        "Si Kecil dapat mengocok telur dengan sendok atau garpu"
+      ]
+    }
+  },
+  "48-59": {
+    "age_group": 4,
+    "questions": {
+      "focus": [
+        "Si Kecil berhasil menumpuk delapan balok ke atas",
+        "Si Kecil mengingat dan menceritakan kembali urutan cerita dari sebuah buku",
+        "Si Kecil menggambar kembali sebuah segitiga setelah Mom beri contoh"
+      ],
+      "thinking": [
+        "Si Kecil berhasil mengurutkan 5-6 balok berdasarkan ukurannya",
+        "Si Kecil dapat menggambar orang dengan minimal tiga bagian tubuh",
+        "Si Kecil mampu menyebutkan lawan kata sederhana"
+      ],
+      "learning": [
+        "Si Kecil dapat menggunakan toilet sendiri",
+        "Si Kecil mampu mengurutkan kegiatan sederhana sehari-hari sejak bangun tidur",
+        "Si Kecil dapat menyadari suatu bahaya dan menghindarinya"
+      ]
+    }
+  },
+  "60-71": {
+    "age_group": 5,
+    "questions": {
+      "focus": [
+        "Si Kecil dapat memusatkan perhatian selama 5-10 menit saat melakukan kegiatan ",
+        "SI Kecil mampu menjawab pertanyaan sederhana setelah dibacakan sebuah cerita",
+        "Si Kecil mengikuti aturan dan menunggu giliran bermain bersama teman-temannya"
+      ],
+      "thinking": [
+        "Si Kecil dapat menghitung 10 benda secara berurutan tanpa ada yang terlewat",
+        "Si Kecil menggunakan kata ganti waktu seperti \"kemarin\", \"besok\", \"pagi\", atau \"malam\"",
+        "Si Kecil bisa menyebutkan kata yang berima seperti \"roda-kuda\", \"nanas-panas\""
+      ],
+      "learning": [
+        "Si Kecil dapat berpakaian sendiri sepenuhnya tanpa bantuan",
+        "Si Kecil belajar mengendarai sepeda roda dua",
+        "Si Kecil mencocokkan waktu pada jam dengan kegiatan sehari-hari"
+      ]
+    }
+  },
+  "72-83": {
+    "age_group": 6,
+    "questions": {
+      "focus": [
+        "Si Kecil menggambar kembali sebuah objek yang kompleks setelah Mom beri contoh",
+        "Si Kecil berhasil melakukan tiga instruksi terpisah yang Mom perintahkan",
+        "Si Kecil dapat mengingat dan mengikuti aturan permainan papan seperti ular tangga atau monopoli"
+      ],
+      "thinking": [
+        "Si Kecil berhasil menghitung 20 benda secara berurtan tanpa ada yang terlewat",
+        "Si Kecil berhasil menyebutkan nama-nama hari dalam seminggu",
+        "Si Kecil memahami hubungan sebab akibat sederhana"
+      ],
+      "learning": [
+        "Si Kecil mulai menulis mengikuti garis pada kertas",
+        "Si Kecil mulai menggunakan uang untuk transaksi sehari-hari",
+        "Si Kecil mampu mengungkapkan perasaannya dengan kalimat lengkap dan dipahami oleh orang lain"
+      ]
+    }
+  },
+  "84-95": {
+    "age_group": 7,
+    "questions": {
+      "focus": [
+        "Si Kecil dapat memusatkan konsentrasi saat membaca buku dengan tulisan yang lebih banyak",
+        "Si Kecil dapat mengingat dan mengikuti aturan hingga menyelesaikan permainan",
+        "Si Kecil berhasil membuat makanan sederhana dengan panduan resep"
+      ],
+      "thinking": [
+        "Si Kecil memahami konsep durasi waktu mulai dari detik, menit, jam, hari, mingggu, bulan dan tahun",
+        "Si Kecil dapat menjawab penjumlahan dan pengurangan sederhana dengan menggunakan benda di sekitarnya",
+        "Si Kecil mampu menggambar manusia dengan 12 bagian tubuh"
+      ],
+      "learning": [
+        "Si Kecil dapat melakukan berbagai kegiatan merawat diri seperti mandi, menggosok gigi, menyisir rambut, dan berpakaian",
+        "Si Kecil mulai membuat perencanaan pribadi seperti kapan waktu bermain, waktu makan, waktu tidur",
+        "Si Kecil mampu melakukan aktivitas yang memerlukan koordinasi otot tubuh seperti berenang atau memanjat"
+      ]
+    }
+  }
+}
