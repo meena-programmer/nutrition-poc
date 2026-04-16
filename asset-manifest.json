@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/nutrition-poc/static/css/main.ac7ad752.css",
+    "main.js": "/nutrition-poc/static/js/main.ca042083.js",
+    "static/js/453.ababb8c1.chunk.js": "/nutrition-poc/static/js/453.ababb8c1.chunk.js",
+    "static/media/character.png": "/nutrition-poc/static/media/character.69cc52dbac9945292f57.png",
+    "static/media/with_boots.png": "/nutrition-poc/static/media/with_boots.d27e0e04da139ce5c7d6.png",
+    "static/media/with_cap.png": "/nutrition-poc/static/media/with_cap.6be2aa7be052f0b73da4.png",
+    "static/media/boots.png": "/nutrition-poc/static/media/boots.8131cf0e648481a3229b.png",
+    "static/media/cap.png": "/nutrition-poc/static/media/cap.393bc3a9cce09c3d846f.png",
+    "index.html": "/nutrition-poc/index.html",
+    "main.ac7ad752.css.map": "/nutrition-poc/static/css/main.ac7ad752.css.map",
+    "main.ca042083.js.map": "/nutrition-poc/static/js/main.ca042083.js.map",
+    "453.ababb8c1.chunk.js.map": "/nutrition-poc/static/js/453.ababb8c1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ac7ad752.css",
+    "static/js/main.ca042083.js"
+  ]
+}
